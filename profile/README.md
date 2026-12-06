@@ -8,7 +8,7 @@
 - **درگاه و هویت مادر:** [wisdomintercessor.com](https://wisdomintercessor.com)
 - **مرجع معماری و لایه صفر:** [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore)
 - **تنه درخت حکمت:** [WisdomEconomy](https://github.com/Wisdom-Intercessor/WisdomEconomy)
-- **درگاه سرزمین خرد و تجربه یکپارچه:** [WisdomLand](https://github.com/Wisdom-Intercessor/WisdomLand)
+- **درگاه سرزمین خرد و تجربه یکپارچه:** [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land)
 - **سه قلمرو تجربه:** **Wis · Dom · Land**
 - **ساختار درخت:** پنج ریشه بنیادین ← WisdomCore (L0) ← WisdomEconomy (تنه) ← هشت شاخه کلان تمدنی (D01–D08)
 
@@ -131,8 +131,7 @@ WisdomEconomy جایگزین WisdomCore نیست، مرجع همه تصمیم‌
 **WisDomLand** تجربه یکپارچه و پیوند سه قلمرو است؛ قلمرو چهارم، شاخه نهم یا جایگزین Wisdom Intercessor نیست. **WisdomLand / سرزمین خرد** درگاه مادر و نقطه ورود به تجربه سه قلمرو است؛ نام کامل درگاه را نباید با برچسب کوتاه قلمرو **Land** یکی دانست.
 
 - [Wisdom Intercessor](https://wisdomintercessor.com) — هویت مادر و درگاه اصلی زیست‌بوم.
-- [WisdomLand](https://github.com/Wisdom-Intercessor/WisdomLand) — معماری درگاه و تجربه یکپارچه سه قلمرو.
-- **Wisland / wisland.ir** — محصول/مسیر تخصصی مرتبط با زمین و محیط‌زیست در زیست‌بوم WisdomLand؛ نام و دامنه آن با WisdomLand و درگاه مادر یکسان نیست و جایگاه آن، تنه درخت یا قلمرو چهارم محسوب نمی‌شود.
+- [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land) — معماری درگاه و تجربه یکپارچه سه قلمرو.
 
 ## 6. قابلیت‌های افقی، هویت و هوشمندی
 
@@ -164,7 +163,7 @@ WisdomEconomy جایگزین WisdomCore نیست، مرجع همه تصمیم‌
 - [WisdomChain](https://github.com/Wisdom-Intercessor/WisdomChain) — زیرساخت فنی L2.
 - [WeCoin](https://github.com/Wisdom-Intercessor/WeCoin) — اسناد و معماری محصول WeCoin.
 - [Wisdom-Treasury](https://github.com/Wisdom-Intercessor/Wisdom-Treasury) — سامانه تخصصی خزانه‌داری.
-- [WisdomLand](https://github.com/Wisdom-Intercessor/WisdomLand) — درگاه و تجربه یکپارچه سه قلمرو.
+- [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land) — درگاه و تجربه یکپارچه سه قلمرو.
 - [WisdomPact](https://github.com/Wisdom-Intercessor/WisdomPact) — پیمان و اصول بنیادین.
 - [Wisdom-Iran](https://github.com/Wisdom-Intercessor/Wisdom-Iran) — چارچوب و برنامه ملی ایران.
 
