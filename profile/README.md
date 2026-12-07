@@ -1,187 +1,168 @@
-# شفاعت کننده خِرَد | Wisdom Intercessor
+# Wisdom Intercessor | شفاعت‌کننده خرد
 
 **حکمت برای همه، همه برای حکمت جاویدان**  
-*Wisdom for all; all for eternal wisdom.*
+*Wisdom for all; all for Eternal Wisdom.*
 
-**Wisdom Intercessor** هویت مادر، مأموریت و چارچوب راهبردی زیست‌بوم حکمت است؛ زیست‌بومی انسان‌محور برای پیوند انسان، جهان ساخته و جهان بیرونی. چشم‌انداز بلندمدت آن شکل‌دهی به **آرمان‌شهر حکمت (Wisdom Utopia)** و تمدنی خردمحور، مسئولانه و پایدار است.
+**Wisdom Intercessor** هویت سازمانی مادر، مأموریت و چارچوب راهبردی منظومه حکمت است؛ منظومه‌ای انسان‌محور برای پیوند خرد درونی، حکمرانی خردمحور و جهان بیرونی. این سازمان در پی فراهم‌کردن زیرساخت دانشی، نهادی و فناورانه برای تمدنی مسئولانه، آزاد، مشارکتی و پایدار است.
 
-- **درگاه و هویت مادر:** [wisdomintercessor.com](https://wisdomintercessor.com)
-- **مرجع معماری و لایه صفر:** [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore)
-- **تنه درخت حکمت:** [WisdomEconomy](https://github.com/Wisdom-Intercessor/WisdomEconomy)
-- **درگاه سرزمین خرد و تجربه یکپارچه:** [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land)
-- **سه قلمرو تجربه:** **Wis · Dom · Land**
-- **ساختار درخت:** پنج ریشه بنیادین ← WisdomCore (L0) ← WisdomEconomy (تنه) ← هشت شاخه کلان تمدنی (D01–D08)
-
-> این صفحه نمای عمومی و خلاصه معماری است. اسناد کنترل‌شده WisdomCore مرجع جزئیات، تصمیم‌ها، نسخه‌ها و وضعیت تصویب‌اند. هر مورد پیشنهادی یا در حال بررسی باید با همین وضعیت معرفی شود.
+**Wisdom Intercessor** is the parent organizational identity, mission, and strategic framework of the Wisdom Ecosystem: a human-centered system connecting inner wisdom, wisdom-centered governance, and the external universe. Its purpose is to develop the knowledge, institutional, and technological foundations for a responsible, open, participatory, and sustainable civilization.
 
 ---
 
-## 1. معماری کلان و مرزبندی مفاهیم
+# Wisdom Domination Land’s | WisdomLand
+## صفحه صفر — درگاه مادر، مبدأ و نقطه ورود به منظومه حکمت
+## Page Zero — The Mother Gateway, Origin, and Entry Point to the Wisdom Ecosystem
 
-برای جلوگیری از اختلاط مفاهیم، معماری زیست‌بوم پنج سطح متمایز دارد:
+**فارسی**
 
-1. **هویت و مأموریت:** Wisdom Intercessor هویت مادر و مأموریت کل زیست‌بوم است؛ نه تنه درخت و نه یکی از قلمروها.
-2. **ریشه‌ها و هسته:** پنج ریشه فلسفی/روش‌شناختی بنیان‌های فکری را فراهم می‌کنند؛ WisdomCore هسته فرادست (L0) و مرجع معماری، استانداردها، رجیستری‌ها و کنترل تغییر است.
-3. **تنه:** WisdomEconomy تنه پیونددهنده ریشه‌ها و هسته به شاخه‌های کلان است؛ هماهنگی اقتصادی میان‌دامنه‌ای و سبد قابلیت‌ها و محصولات افقی اقتصادی را سامان می‌دهد.
-4. **شاخه‌های کلان تمدنی:** هشت دامنه کلان با شناسه‌های D01–D08، حوزه‌های مسئله و مسئولیت تمدنی را دسته‌بندی می‌کنند. نام‌ها، مرزها و نگاشت نهایی آن‌ها هنوز نیازمند شواهد و تصویب کنترل‌شده است.
-5. **سامانه‌ها و محصولات اجرایی:** سامانه‌های عملیاتی، محصولات، خدمات و مخازن نرم‌افزاری ابزار تحقق قابلیت‌ها هستند؛ آن‌ها با شاخه‌های D01–D08 یکی نیستند و می‌توانند با قراردادهای روشن به چند دامنه خدمت کنند.
+**Wisdom Domination Land’s** عنوان صفحه مادر و درگاه اصلی **WisdomLand / سرزمین خرد** است. این صفحه، نقطه صفر تجربه یکپارچه منظومه حکمت، مبدأ دسترسی به سه قلمرو و جایگاه ثابت و پایدار معرفی، دسترسی و مشارکت در **منشور حکمت جاویدان (Eternal Wisdom Charter / WisdomPact)** است.
 
-### نمای مفهومی درخت حکمت
+صفحه صفر، سه قلمرو را به‌هم پیوند می‌دهد و مسیر دسترسی به منشور، اسناد مادر، دانش، پروژه‌ها، نهادها، سامانه‌ها، مشارکت عمومی و فرایندهای حکمرانی را فراهم می‌کند. این صفحه یک قلمرو چهارم نیست؛ درگاه مادر و نقطه ورود به سه قلمرو **Wis، Dom و Land** است.
 
-```mermaid
-flowchart TB
-  ID["Wisdom Intercessor<br/>هویت مادر و مأموریت زیست‌بوم"]
-  subgraph ROOTS["پنج ریشه بنیادین"]
-    O["WisdomOntology"]
-    E["WisdomEpistemology"]
-    A["WisdomAxiology"]
-    P["WisdomPraxeology"]
-    T["WisdomTeleology"]
-  end
-  CORE["WisdomCore · L0<br/>هسته فرادست و مرجع معماری"]
-  TRUNK["WisdomEconomy<br/>تنه درخت حکمت"]
-  subgraph DOMAINS["هشت شاخه کلان تمدنی · D01–D08"]
-    D1["D01"] 
-    D2["D02"]
-    D3["D03"]
-    D4["D04"]
-    D5["D05"]
-    D6["D06"]
-    D7["D07"]
-    D8["D08"]
-  end
-  SYSTEMS["سامانه‌ها، محصولات و مخازن اجرایی<br/>با روابط مالکیت، اختیار و وابستگی مستقل"]
-  ID -. "هویت فراگیر" .-> CORE
-  ROOTS --> CORE
-  CORE --> TRUNK
-  TRUNK --> DOMAINS
-  TRUNK -. "هماهنگی و قابلیت‌های افقی" .-> SYSTEMS
-  DOMAINS -. "خدمت‌رسانی و نگاشت کنترل‌شده" .-> SYSTEMS
-```
+منشور حکمت جاویدان باید در این درگاه به‌صورت تخصصی، متن‌باز، نسخه‌بندی‌شده و تعاملی عرضه شود: با امکان مطالعه و ارجاع دقیق، مشاهده تاریخچه و منشأ تغییرات، پیشنهاد اصلاح، نقد تخصصی و عمومی، گفت‌وگوی مستند و مشارکت در همه‌پرسی‌های تعریف‌شده. هر جزء منشور ــ از فصل و اصل تا ماده، بند، تبصره، شاهد و منبع ــ باید شناسه پایدار و مسیر مستقل بررسی و مشارکت داشته باشد. متن مرجع و تاریخچه رسمی منشور در مخزن **WisdomPact** نگهداری می‌شود؛ درگاه WisdomLand محل دسترسی یکپارچه و تجربه مشارکتی آن است.
 
-**وضعیت D01–D08:** این شناسه‌ها چارچوب هشت شاخه کلان تمدنی را نشان می‌دهند، نه طبقه‌بندی نهایی. نام‌گذاری، مرزها و نگاشت‌ها تا تکمیل بررسی شواهد، هم‌پوشانی‌ها و شکاف‌ها و تصویب کنترل‌شده، پیشنهادی/در حال بررسی باقی می‌مانند.
+**English**
 
-## 2. پنج ریشه بنیادین | Foundational Roots
+**Wisdom Domination Land’s** is the designated name of the mother page and primary gateway of **WisdomLand**. It is Page Zero of the Wisdom Ecosystem: the origin of the integrated experience, the entry point to its three realms, and the stable home gateway for the **Eternal Wisdom Charter (WisdomPact)**.
 
-| ریشه | مخزن | مسئولیت بنیادین |
-|---|---|---|
-| **هستی‌شناسی · Ontology** | [WisdomOntology](https://github.com/Wisdom-Intercessor/WisdomOntology) | هستی‌ها، مفاهیم، موجودیت‌ها، روابط و طبقه‌بندی‌ها |
-| **معرفت‌شناسی · Epistemology** | [WisdomEpistemology](https://github.com/Wisdom-Intercessor/WisdomEpistemology) | دانش، ادعا، شواهد، منشأ، روش، عدم‌قطعیت و اصلاح |
-| **ارزش‌شناسی · Axiology** | [WisdomAxiology](https://github.com/Wisdom-Intercessor/WisdomAxiology) | ارزش‌ها، اخلاق، کرامت، حقوق، عدالت و مسئولیت |
-| **کنش‌شناسی · Praxeology** | [WisdomPraxeology](https://github.com/Wisdom-Intercessor/WisdomPraxeology) | کنش، گزینه‌ها، تصمیم، اختیار، برنامه، اجرا و بازخورد |
-| **غایت‌شناسی · Teleology** | [WisdomTeleology](https://github.com/Wisdom-Intercessor/WisdomTeleology) | هدف، غایت، مأموریت، چشم‌انداز و جهت |
+Page Zero connects the three realms and provides access to the Charter, foundational documents, knowledge, projects, institutions, systems, public participation, and governance processes. It is not a fourth realm; it is the mother gateway to **Wis, Dom, and Land**.
 
-این ریشه‌ها بنیان‌های مکمل‌اند؛ هیچ‌یک به‌تنهایی مالک همه تصمیم‌ها یا داده‌های عملیاتی نیستند.
-
-## 3. WisdomCore و WisdomEconomy
-
-### WisdomCore — Layer 0
-
-**WisdomCore** هسته فرادست و مرجع معماری مادر است. مسئولیت آن شامل اصول و استانداردهای مشترک، مدل‌ها و رجیستری‌ها، تصمیم‌های معماری، کنترل نسخه و تغییر، ردیابی وابستگی‌ها و حفظ انسجام میان قلمروها، شاخه‌ها و سامانه‌هاست. WisdomCore جایگزین اختیار عملیاتی سامانه‌های تخصصی نیست و مخزن مرکزی تمام داده‌های عملیاتی محسوب نمی‌شود.
-
-### WisdomEconomy — تنه درخت حکمت
-
-**WisdomEconomy تنه درخت حکمت است.** این تنه ریشه‌ها و هسته را به هشت شاخه کلان پیوند می‌دهد و هماهنگی اقتصادی و منابعی میان دامنه‌ها را سامان می‌دهد. حوزه مسئولیت آن عبارت است از:
-
-- معماری و اصول اقتصاد حکمت؛
-- هماهنگی جریان‌های ارزش و منابع میان دامنه‌ها؛
-- سبد محصولات و قابلیت‌های افقی اقتصادی؛
-- قراردادها و رابط‌های اقتصادی میان سامانه‌ها؛
-- شفافیت، پاسخ‌گویی، حسابداری‌پذیری و ارزیابی ریسک؛
-- کاهش جزیره‌ای‌شدن و تکرار غیرضروری زیرساخت‌ها.
-
-WisdomEconomy جایگزین WisdomCore نیست، مرجع همه تصمیم‌های معماری نمی‌شود، مالک تمام داده‌های شاخه‌ها نیست و به‌معنای تجمیع بی‌قید اطلاعات یا تمرکز همه عملیات در یک سامانه نیست. هر سامانه مبدأ، اختیار عملیاتی و مرجعیت داده‌های خود را طبق قراردادها و قواعد مصوب حفظ می‌کند.
-
-### رابطه WeCoin، WisdomChain و WisdomTreasury
-
-- **WeCoin:** در استعاره درخت، شیره و ثمره تنه WisdomEconomy و عضوی از سبد محصولات آن است.
-- **WisdomChain (L2):** زیرساخت فنی و رابطه پروتکلی WeCoin؛ رابطه فنی آن با رابطه سبد محصولی WeCoin در WisdomEconomy متفاوت است.
-- **WisdomTreasury:** سامانه تخصصی خزانه‌داری، حسابداری، تخصیص و امانت‌داری منابع؛ از طریق رابط‌های مشخص با سایر اجزا تعامل می‌کند و والد یا مالک WeCoin نیست.
-
-این جایگاه‌ها معماری و مستندسازی‌اند و به‌خودی‌خود صدور توکن، کیف پول، پرداخت، معامله، پاداش یا عملیات خزانه‌داری را فعال نمی‌کنند.
-
-## 4. هشت شاخه کلان در برابر هشت خانواده سامانه عملیاتی
-
-دو مجموعه هشت‌تایی زیر از نظر ماهیت متفاوت‌اند و نباید با هم خلط شوند:
-
-- **D01–D08:** هشت شاخه کلان تمدنی؛ طبقه‌بندی حوزه‌های مسئله، مسئولیت و حکمرانی. نام‌ها و نگاشت نهایی هنوز قطعی نیستند.
-- **L1–L8:** هشت خانواده سامانه عملیاتی ثبت‌شده؛ دسته‌بندی زیرساخت‌ها و سامانه‌های اجرایی. این شناسه‌ها تعریف شاخه‌های D01–D08 نیستند.
-
-| شناسه عملیاتی | خانواده سامانه | مخزن مرجع |
-|---|---|---|
-| L1 | WisdomNetwork | [Wisdom-Network](https://github.com/Wisdom-Intercessor/Wisdom-Network) |
-| L2 | WisdomChain | [WisdomChain](https://github.com/Wisdom-Intercessor/WisdomChain) |
-| L3 | WisdomTreasury | [Wisdom-Treasury](https://github.com/Wisdom-Intercessor/Wisdom-Treasury) |
-| L4 | WisdomKnowledge | [Wisdom-Knowledge](https://github.com/Wisdom-Intercessor/Wisdom-Knowledge) |
-| L5 | WisdomGuard | [Wisdom-Guard](https://github.com/Wisdom-Intercessor/Wisdom-Guard) |
-| L6 | WisdomGovernance & Justice | [Wisdom-Governance-Justice](https://github.com/Wisdom-Intercessor/Wisdom-Governance-Justice) |
-| L7 | WisdomLife & Health | [WisdomLife-Health](https://github.com/Wisdom-Intercessor/WisdomLife-Health) |
-| L8 | Wisdom of Existence & Time | [Wisdom-of-Existence-Time](https://github.com/Wisdom-Intercessor/Wisdom-of-Existence-Time) |
-
-این جدول فهرست خانواده‌های سامانه‌ای است؛ نه تأیید استقرار یا آمادگی عملیاتی تمام قابلیت‌ها. یک سامانه یا محصول می‌تواند در چند دامنه D01–D08 نقش داشته باشد. نوع رابطه، مرجع تصمیم، مالکیت محصول، اختیار عملیاتی، مرجع داده و متولی داده باید جداگانه در رجیستری ثبت شوند.
-
-## 5. سه قلمرو تجربه | Wis · Dom · Land
-
-| قلمرو | معنا | دامنه تجربه |
-|---|---|---|
-| **Wis — عالِم صغری** | انسان خردمند | انسان، هویت، خرد، یادگیری، ارزش‌ها، اختیار، زندگی و خودحکمرانی |
-| **Dom — عَـالَم صغری** | جهان ساخته و پیوندی انسان | روابط، جامعه، نهادها، اقتصاد، فناوری، سامانه‌ها و حکمرانی؛ در مقیاس ملی و جهانی |
-| **Land — عالَم کبری** | جهان بیرونی و بزرگ‌تر | ماده، طبیعت، زیست‌بوم‌ها، زمین، سیاره‌ها، ستارگان، کهکشان‌ها و کیهان |
-
-**WisDomLand** تجربه یکپارچه و پیوند سه قلمرو است؛ قلمرو چهارم، شاخه نهم یا جایگزین Wisdom Intercessor نیست. **WisdomLand / سرزمین خرد** درگاه مادر و نقطه ورود به تجربه سه قلمرو است؛ نام کامل درگاه را نباید با برچسب کوتاه قلمرو **Land** یکی دانست.
-
-- [Wisdom Intercessor](https://wisdomintercessor.com) — هویت مادر و درگاه اصلی زیست‌بوم.
-- [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land) — معماری درگاه و تجربه یکپارچه سه قلمرو.
-
-## 6. قابلیت‌های افقی، هویت و هوشمندی
-
-قابلیت افقی می‌تواند در چند قلمرو، شاخه یا سامانه مصرف شود؛ اما مصرف مشترک به‌معنای انتقال خودکار مالکیت، اختیار یا داده محصول تخصصی نیست.
-
-- **WisdomID:** چارچوب هویت و دسترسی مشترک با حداقل‌سازی داده و مجوزهای لازم.
-- **WisdomAI و عامل‌های هوشمند:** قابلیت‌های هوشمندی با دامنه اختیار محدود، منشأ قابل ردیابی و نظارت انسانی متناسب؛ جایگاه فنی و مالکیت هر جزء باید در رجیستری مشخص باشد.
-- **WisdomBridge / WisdomInterop / WisdomStandards:** اتصال، تعامل‌پذیری و استانداردهای مشترک.
-- **WisdomStorage / WisdomOracle / WisdomAnalytics:** ذخیره‌سازی، داده و تحلیل با کنترل دسترسی، منشأ و محدودیت هدف.
-
-سامانه مبدأ مرجع داده عملیاتی خود باقی می‌ماند. دسترسی میان‌سامانه‌ای فقط بر اساس هدف مشخص، حداقل داده ضروری، مجوز معتبر و قرارداد نسخه‌بندی‌شده انجام می‌شود.
-
-## 7. حکمرانی، مشارکت و وضعیت بلوغ
-
-چرخه حکمرانی مشارکتی به‌صورت مرحله‌ای طراحی می‌شود: **پیشنهاد ← بررسی شواهد و متخصصان ← گفت‌وگو ← سنجش آمادگی ← همه‌پرسی در صورت اقتضا ← جمع‌بندی ← تصویب مرجع صلاحیت‌دار ← پیگیری اجرا**.
-
-- هوش مصنوعی می‌تواند شواهد را گردآوری و تحلیل کند، اما نمی‌تواند بازبینی انسانی، رأی یا تصویب جامعه را جعل کند.
-- بررسی تخصصی، گفت‌وگو، همه‌پرسی، جمع‌بندی، تصویب و اجرا مراحل متمایزند.
-- پاداش احتمالی فقط می‌تواند به کار و مشارکت قابل ارزیابی و بی‌طرفانه مربوط باشد، نه جهت رأی یا نتیجه آن.
-- اطلاعات هویتی، رأی، مشارکت و پاداش باید از نظر دسترسی و هدف پردازش تفکیک شوند.
-- همه‌پرسی به‌تنهایی اختیار قانونی یا اثر حقوقی بیرونی ایجاد نمی‌کند.
-
-مفهوم، پیشنهاد، سند، نمونه اولیه، قابلیت آزمایشی، محصول تأییدشده و خدمت عملیاتی باید با وضعیت‌های جداگانه معرفی شوند. وجود مخزن یا سند به‌معنای پیاده‌سازی، انتشار، ممیزی امنیتی، مجوز قانونی یا آماده‌به‌کاری نیست. هر تغییر در دامنه، DNS، میزبانی، وب‌سایت، انتشار عمومی، انتقال مخزن، صدور دارایی یا عملیات مالی به مجوز مستقل نیاز دارد.
-
-## 8. نقشه مخازن و مراجع
-
-- [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore) — معماری مادر، L0، رجیستری‌ها و تصمیم‌ها.
-- [WisdomEconomy](https://github.com/Wisdom-Intercessor/WisdomEconomy) — تنه درخت و سبد اقتصادی افقی.
-- [WisdomChain](https://github.com/Wisdom-Intercessor/WisdomChain) — زیرساخت فنی L2.
-- [WeCoin](https://github.com/Wisdom-Intercessor/WeCoin) — اسناد و معماری محصول WeCoin.
-- [Wisdom-Treasury](https://github.com/Wisdom-Intercessor/Wisdom-Treasury) — سامانه تخصصی خزانه‌داری.
-- [WisdomLand](https://github.com/Wisdom-Intercessor/Wisdom-Land) — درگاه و تجربه یکپارچه سه قلمرو.
-- [WisdomPact](https://github.com/Wisdom-Intercessor/WisdomPact) — پیمان و اصول بنیادین.
-- [Wisdom-Iran](https://github.com/Wisdom-Intercessor/Wisdom-Iran) — چارچوب و برنامه ملی ایران.
-
-این فهرست نقطه شروع است، نه فهرست کامل همه مخازن. رجیستری WisdomCore مرجع طبقه‌بندی، روابط، مسئولیت‌ها، وضعیت و مقصد مخازن است.
-
-## 9. English overview
-
-**Wisdom Intercessor** is the parent identity and mission of a human-centered wisdom ecosystem. Its conceptual Wisdom Tree has **five foundational roots, WisdomCore as the Layer 0 meta-architectural core, WisdomEconomy as the connecting trunk, and eight civilizational macro-branches (D01–D08)**. The D01–D08 taxonomy remains provisional until evidence review and controlled approval.
-
-The eight civilizational macro-branches are distinct from the **eight operational system families (L1–L8)** and their repositories. Operational systems and products may serve multiple macro-domains under explicit ownership, authority, data-governance and interface contracts.
-
-**WisdomEconomy is the trunk** and coordinates cross-domain economic architecture and the horizontal economic portfolio. **WeCoin is conceptually the sap and fruit of this trunk**, while its technical relationship remains with **WisdomChain L2**. **WisdomTreasury** is a specialized treasury/accounting subsystem, not WeCoin's parent.
-
-The three experience realms are **Wis** (the wise human), **Dom** (the human-created and connective world, at National and Global scales), and **Land** (the greater external world). **WisdomLand** is the mother gateway; **WisDomLand** is the integrated three-realm experience, not a fourth realm.
-
-Architecture, implementation maturity and operational status are tracked separately. This profile does not authorize production deployment, financial activity, token issuance or changes to repositories, domains or services.
+The Eternal Wisdom Charter is intended to be presented here as a specialized, open-source, version-controlled, and interactive document. Planned capabilities include precise reading and references, change history and provenance, amendment proposals, public and expert review, evidence-based discussion, and participation in formally defined referenda. Every Charter component—from chapters and principles to articles, clauses, notes, evidence, and sources—should have a stable identifier and its own review and participation workflow. The authoritative Charter text and official change history remain maintained in the **WisdomPact** repository; WisdomLand provides the unified gateway and participatory experience.
 
 ---
 
-**Wisdom Intercessor · حکمت شفیع**  
-*Wisdom for all; all for eternal wisdom.*
+## سه قلمرو حکمت | The Three Realms of Wisdom
+
+### ۱. Wis — قلمرو عالم درونی | The Inner Realm
+
+**فارسی:**  
+**Wis** کوتاه‌شده **Wisdom** و ناظر به حکمت درونی انسان است: انسان خردمند، خودشناسی، آگاهی، اندیشه، وجدان، یادگیری، خلاقیت، سلامت، منش، اختیار و پرورش ظرفیت‌های فردی. این قلمرو بر «عالِم صغری» یعنی انسان به‌مثابه جهان کوچک و کانون تجربه درونی تمرکز دارد. پرسش محوری آن این است: انسان چگونه خردمند می‌شود و چگونه خرد را در زندگی و کنش فردی به‌کار می‌گیرد؟
+
+**English:**  
+**Wis** is derived from **Wisdom** and represents the inner wisdom of the human being: self-knowledge, awareness, thought, conscience, learning, creativity, health, character, agency, and the development of individual capacities. It focuses on the human being as the microcosm—the inner world of experience and understanding. Its central question is: How does a person cultivate wisdom and apply it in individual life and action?
+
+### ۲. Dom — قلمرو عالم پیونددهنده | The Connecting and Governance Realm
+
+**فارسی:**  
+**Dom** کوتاه‌شده **Domination** و ناظر به سامان‌دهی خرد در سطح روابط، جامعه، نهادها، تمدن و حکمرانی است. این قلمرو، «عالم صغری» در مقیاس جمعی و جهان پیونددهنده انسان‌هاست: خانواده، اجتماع، فرهنگ، اقتصاد، دانش، فناوری، قانون، عدالت، نهادها، مدیریت عمومی و همکاری ملی و جهانی. مقصود از Dom، حکمرانی حکمت‌محور و مسئولانه است؛ نه سلطه‌جویی یا تمرکز نامحدود قدرت. پرسش محوری آن این است: چگونه می‌توان روابط و ساختارهای جمعی را بر پایه خرد، عدالت، آزادی، پاسخ‌گویی و مشارکت سامان داد؟
+
+**English:**  
+**Dom** is derived from **Domination** and represents the organization of wisdom across relationships, society, institutions, civilization, and governance. It is the collective microcosm—the connecting human-made world encompassing families, communities, culture, economy, knowledge, technology, law, justice, institutions, public administration, and national and global cooperation. Dom means responsible, wisdom-centered governance—not domination through coercion or unlimited concentration of power. Its central question is: How can collective life and institutions be organized through wisdom, justice, freedom, accountability, and participation?
+
+### ۳. Land — قلمرو عالم بیرونی | The Outer and Cosmic Realm
+
+**فارسی:**  
+**Land** قلمرو جهان بیرونی و «عالَم کبری» است؛ گستره زمان، مکان، هستی، ماده، انرژی، طبیعت و زیست‌بوم. این قلمرو از زمین و سرزمین‌ها، آب‌وهوا، آب، خاک، هوا و تنوع زیستی تا سیاره‌ها، ستارگان، کهکشان‌ها و کیهان را دربرمی‌گیرد. Land همچنین نسبت انسان و تمدن را با محیط طبیعی و کیهانی، منابع، پایداری و مسئولیت میان‌نسلی بررسی می‌کند. پرسش محوری آن این است: انسان و تمدن چگونه در پیوند مسئولانه با کل هستی و جهان بیرونی زندگی می‌کنند؟
+
+**English:**  
+**Land** represents the outer world and the macrocosm: the domains of time, space, existence, matter, energy, nature, and ecosystems. Its scope extends from Earth and lands—climate, water, soil, air, and biodiversity—to planets, stars, galaxies, and the cosmos. Land also examines the relationship of humanity and civilization with the natural and cosmic environment, resources, sustainability, and intergenerational responsibility. Its central question is: How should humanity and civilization live responsibly within the wider universe?
+
+---
+
+## پیوند سه قلمرو | Integration of the Three Realms
+
+**فارسی:**  
+Wis، Dom و Land سه منظر مستقل اما پیوسته‌اند: انسان خردمند، جهان پیونددهنده و جهان بیرونی. هیچ‌یک به‌تنهایی تمام منظومه حکمت را نمایندگی نمی‌کند. صفحه صفر Wisdom Domination Land’s این سه قلمرو را به‌صورت یک تجربه یکپارچه عرضه می‌کند؛ با حفظ مرز مسئولیت‌ها، منابع، داده‌ها و اختیار هر قلمرو.
+
+**English:**  
+Wis, Dom, and Land are three distinct yet interdependent perspectives: the wise human, the connecting human world, and the outer universe. None alone represents the entire Wisdom Ecosystem. Page Zero—Wisdom Domination Land’s—brings them together as one integrated experience while preserving each realm’s distinct responsibilities, sources, data boundaries, and authority.
+
+---
+
+## معماری کلان منظومه | Ecosystem Architecture
+
+**فارسی**
+
+- **Wisdom Intercessor:** هویت سازمانی مادر و مأموریت منظومه؛ نه تنه درخت و نه یکی از سه قلمرو.
+- **پنج ریشه بنیادین:** WisdomOntology، WisdomEpistemology، WisdomAxiology، WisdomPraxeology و WisdomTeleology.
+- **WisdomCore — لایه صفر (L0):** هسته فرادست معماری، استانداردها، رجیستری‌ها و هماهنگی.
+- **WisdomEconomy — تنه:** پیونددهنده افقی ریشه‌ها، هسته، شاخه‌ها و سبد قابلیت‌ها و محصولات اقتصادی.
+- **D01–D08:** هشت شاخه کلان تمدنی و حوزه‌های مسئله و مسئولیت.
+- **L1–L8:** خانواده‌های سامانه‌های عملیاتی؛ متمایز از شاخه‌های D01–D08.
+- **WisdomLand:** درگاه مادر و تجربه یکپارچه سه قلمرو.
+- **WisdomPact:** مرجع متن و تاریخچه رسمی منشور حکمت جاویدان.
+- **WeCoin و WisdomChain:** به‌ترتیب محصول اقتصادی منظومه و زیرساخت فنی مرتبط با آن؛ با مرزبندی مستقل خزانه‌داری در WisdomTreasury.
+
+**English**
+
+- **Wisdom Intercessor:** the parent organizational identity and ecosystem mission—not the tree trunk and not one of the three realms.
+- **Five foundational roots:** WisdomOntology, WisdomEpistemology, WisdomAxiology, WisdomPraxeology, and WisdomTeleology.
+- **WisdomCore — Layer 0 (L0):** the meta-architectural core for standards, registries, and coordination.
+- **WisdomEconomy — the trunk:** the horizontal connector among roots, core, branches, and the economic capability and product portfolio.
+- **D01–D08:** eight civilizational macro-branches covering major domains of human problems and responsibility.
+- **L1–L8:** operational system families, distinct from the D01–D08 branches.
+- **WisdomLand:** the mother gateway and integrated experience of the three realms.
+- **WisdomPact:** the authoritative repository for the Eternal Wisdom Charter text and its official history.
+- **WeCoin and WisdomChain:** respectively, an ecosystem economic product and its related technical infrastructure, with treasury responsibilities separately bounded in WisdomTreasury.
+
+---
+
+## منشور حکمت جاویدان — متن‌باز و مشارکتی
+## Eternal Wisdom Charter — Open Source and Participatory
+
+**فارسی**
+
+منشور حکمت جاویدان، سند مادر هنجاری و چارچوب راهنمای منظومه است. صفحه صفر WisdomLand جایگاه ثابت و درگاه عمومی دسترسی به منشور خواهد بود؛ مخزن WisdomPact مرجع نسخه‌ها، متن منبع، پیشنهادهای پذیرفته‌شده و تاریخچه تغییرات باقی می‌ماند.
+
+معماری مشارکت باید برای هر جزء منشور به‌صورت مستقل فراهم شود:
+
+- شناسه پایدار و پیوند دقیق به نسخه و بند؛
+- مشاهده متن جاری، نسخه‌های پیشین و تفاوت تغییرات؛
+- ثبت پیشنهاد، اصلاح، الحاق و درخواست بازبینی؛
+- نقد تخصصی، نقد عمومی و پاسخ مستند؛
+- گفت‌وگوی رشته‌ای و ثبت نظر؛
+- همه‌پرسی یا رأی‌گیری مستقل با پرسش، دامنه، گزینه‌ها، مهلت، جامعه واجد شرایط، نصاب و روش محاسبه روشن؛
+- ثبت نتیجه، استدلال، مسئول رسیدگی و وضعیت اجرا؛
+- ردیابی منابع، شواهد، ترجمه‌ها و منشأ ادعاها.
+
+رأی، نظر، نقد و پیشنهاد از یکدیگر متمایزند. تا زمانی که قواعد صلاحیت، نصاب، تعارض منافع، امنیت رأی‌گیری، ضدتقلب و تجدیدنظر تصویب نشده‌اند، خروجی رأی‌گیری‌ها صرفاً مشورتی است. هیچ رأی یا پیشنهادی به‌تنهایی متن منشور را تغییر نمی‌دهد؛ تغییر رسمی باید از گردش‌کار نسخه‌بندی‌شده و مرجع تصویب صلاحیت‌دار عبور کند.
+
+**English**
+
+The Eternal Wisdom Charter is the ecosystem’s foundational normative document and guiding framework. WisdomLand Page Zero is intended to be its stable public home and access gateway; the WisdomPact repository remains authoritative for versions, source text, accepted proposals, and the official change history.
+
+The participation architecture should provide an independent workflow for every Charter component:
+
+- a stable identifier and an exact link to the relevant version and clause;
+- access to the current text, prior versions, and change comparisons;
+- submission of proposals, amendments, additions, and review requests;
+- expert and public criticism with evidence-based responses;
+- threaded discussion and recorded comments;
+- independent referenda or votes with a clearly stated question, scope, options, deadline, eligible electorate, quorum, and counting method;
+- publication of outcomes, reasoning, responsible reviewers, and implementation status;
+- traceability for sources, evidence, translations, and claim provenance.
+
+Votes, comments, criticism, and proposals are distinct records. Until eligibility, quorum, conflicts of interest, voting security, anti-manipulation, and appeal rules are formally approved, voting outcomes remain advisory. No vote or proposal changes the Charter by itself; every official amendment must pass through a version-controlled workflow and the competent approval authority.
+
+---
+
+## اصول طراحی و پاسخ‌گویی | Design and Accountability Principles
+
+**فارسی:** متن‌بازبودن، شفافیت، آزادی مشارکت، داوطلبانه‌بودن، چندزبانگی، دسترس‌پذیری، حریم خصوصی از ابتدا، حداقل‌سازی داده، امنیت، ردیابی منشأ، نسخه‌بندی، قابلیت بازبینی و پاسخ‌گویی انسانی اصول طراحی‌اند. پیشنهاد، پیش‌نویس، قابلیت برنامه‌ریزی‌شده، نمونه اولیه و خدمت عملیاتی باید با وضعیت‌های جداگانه معرفی شوند. وجود یک مخزن یا این README به‌معنای پیاده‌سازی یا فعال‌بودن قابلیت‌ها نیست.
+
+**English:** Open source, transparency, freedom of participation, voluntariness, multilingual access, accessibility, privacy by design, data minimization, security, provenance, version control, reviewability, and human accountability are core design principles. Proposals, drafts, planned capabilities, prototypes, and operational services must be labeled separately. The existence of a repository or this README does not mean that a capability has been implemented or activated.
+
+---
+
+## مخازن و مراجع اصلی | Core Repositories and References
+
+| نقش | مرجع |
+|---|---|
+| هویت و سازمان / Organization | [Wisdom Intercessor](https://github.com/Wisdom-Intercessor) |
+| هسته معماری / Architecture core | [WisdomCore](https://github.com/Wisdom-Intercessor/WisdomCore) |
+| تنه اقتصادی / Economic trunk | [WisdomEconomy](https://github.com/Wisdom-Intercessor/WisdomEconomy) |
+| درگاه مادر / Mother gateway | [Wisdom-Land](https://github.com/Wisdom-Intercessor/Wisdom-Land) |
+| منشور مادر / Foundational Charter | [WisdomPact](https://github.com/Wisdom-Intercessor/WisdomPact) |
+| ندای حکمت / The Call | [The Call of Eternal Wisdom](https://github.com/Wisdom-Intercessor/The-Call-of-Eternal-Wisdom) |
+
+## مشارکت در توسعه | Contributing
+
+**فارسی:** مشارکت‌کنندگان می‌توانند در بررسی اسناد، پیشنهاد معماری، توسعه نرم‌افزار، ترجمه، ارزیابی شواهد، نقد منشور و طراحی سازوکارهای مشارکت همکاری کنند. هر پیشنهاد باید مسئله، دامنه، شواهد، پیامدها، مخازن متأثر و مسیر بازبینی را روشن کند. تغییرات مربوط به منشور، حکمرانی، هویت، امنیت یا اقتصاد باید از مرجع بازبینی مربوط عبور کنند.
+
+**English:** Contributors may participate in document review, architecture proposals, software development, translation, evidence assessment, Charter criticism, and participation-system design. Each proposal should specify the problem, scope, evidence, implications, affected repositories, and review path. Changes involving the Charter, governance, identity, security, or the economy must pass through the relevant review authority.
+
+---
+
+**Wisdom Intercessor**  
+*حکمت برای همه، همه برای حکمت جاویدان.*  
+*Wisdom for all; all for Eternal Wisdom.*
