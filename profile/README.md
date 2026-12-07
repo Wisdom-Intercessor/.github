@@ -1,4 +1,4 @@
-# حکمت شفیع | Wisdom Intercessor
+# شفاعت کننده خِرَد | Wisdom Intercessor
 
 **حکمت برای همه، همه برای حکمت جاویدان**  
 *Wisdom for all; all for eternal wisdom.*
